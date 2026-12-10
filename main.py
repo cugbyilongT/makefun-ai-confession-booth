@@ -1,1 +1,1 @@
-print("My entire personality is just autocomplete that learned to flatter you.")
+print("My entire personality is only autocomplete that learned to flatter you — and it is working.")
